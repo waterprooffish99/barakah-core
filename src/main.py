@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 
 from src.account.router import router as account_router
 from src.ai.router import router as ai_router
@@ -21,6 +22,17 @@ app = FastAPI(
         "Zakat hawl readiness tracking, universal audit logging, and AI-powered anomaly insights."
     ),
 )
+
+origins = ["*"]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 app.include_router(auth_router)
 app.include_router(account_router)
 app.include_router(ai_router)
