@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **Riba-Free Foundation**: Does this design strictly exclude interest (riba) or fixed return guarantees?
+- [ ] **Asset-Backed & Ethical**: Is every transaction linked to a tangible asset/service? Is there any Haram industry exposure?
+- [ ] **Risk-Sharing & Transparency**: Are contracts clear and free from excessive uncertainty (Gharar)? Does it support risk-sharing models?
+- [ ] **Auditability & Zakat**: Is the ledger entry immutable? Does the schema support Zakat eligibility identification?
+- [ ] **Compliance by Design**: Are Shariah constraints enforced programmatically as hard blockers?
+- [ ] **Simplicity & Modularity**: Does this follow the "Simplicity First" approach (e.g., modular monolith vs microservices)?
 
 ## Project Structure
 
